@@ -1,0 +1,27 @@
+cd D:\51Testing\
+rename Docker01 0401-Docker01
+rename Docker01.mp4 0401-Docker01.mp4
+rename Docker02 0402-Docker02
+rename Docker02.mp4 0402-Docker02.mp4
+rename Docker03 0403-Docker03
+rename Docker03.mp4 0403-Docker03.mp4
+rename Linux01 0301-Linux01
+rename Linux01.mp4 0301-Linux01.mp4
+rename Linux02 0302-Linux02
+rename Linux02.mp4 0302-Linux02.mp4
+rename Linux03 0303-Linux03
+rename Linux03.mp4 0303-Linux03.mp4
+rename Python01 0201-Python01
+rename Python01.mp4 0201-Python01.mp4
+rename Python02 0202-Python02
+rename Python02.mp4 0202-Python02.mp4
+rename Python03 0203-Python03
+rename Python03.mp4 0203-Python03.mp4
+rename Python04 0204-Python04
+rename Python04.mp4 0204-Python04.mp4
+rename ฒโสิธลยÛ01 0101-ฒโสิธลยÛ01
+rename ฒโสิธลยÛ01.mp4 0101-ฒโสิธลยÛ01.mp4
+rename ฒโสิธลยÛ02 0102-ฒโสิธลยÛ02
+rename ฒโสิธลยÛ02.mp4 0102-ฒโสิธลยÛ02.mp4
+rename ฒโสิธลยÛ03 0103-ฒโสิธลยÛ03
+rename ฒโสิธลยÛ03.mp4 0103-ฒโสิธลยÛ03.mp4
